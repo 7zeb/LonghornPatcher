@@ -47,7 +47,7 @@ Before running a patch job, add your own copies of:
   - Put PnP chipset drivers (folders containing `.inf`, `.sys`, `.cat`) inside `drivers/chipset/`
 - **Unpatched ISO(s)**: Drop one or more `.iso` images into `input-isos/`
 
-### 2. Install Python Dependencies (if running from `.py`)
+### 2. Install Python Dependencies (if running from `.py`) IGNORE THIS if you downloaded from Releases
 ```powershell
 pip install -r requirements.txt
 ```
@@ -57,6 +57,7 @@ pip install -r requirements.txt
 python LonghornPatcher.py
 ```
 *(Or double-click `LonghornPatcher.exe` if compiled.)*
+> We strongly recommend running the GUI version of the program as it let's you customize all the things you want to do (for example: if you have the patched acpi.sys but no drivers, then you can just select that) 
 
 1. Check the left **Plex Task Pane** to verify `acpi.sys`, `drivers/`, and `resources/` show **READY**.
 2. Check the ISOs you want to patch in **Input ISO Queue**.
@@ -79,6 +80,9 @@ python LonghornPatcherCLI.py --no-ahci --no-chipset
 ```
 
 Run `python LonghornPatcherCLI.py --help` for all CLI flags.
+
+
+> Launching the CLI from the .exe file will not let you customize any of the flags, it will just run and build the new ISO.
 
 ---
 

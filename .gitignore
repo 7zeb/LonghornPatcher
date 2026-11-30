@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Build artifacts
+build/
+dist/
+
+# Scratch temp directory (auto-wiped)
+resources/temp/*
+!resources/temp/.gitkeep
+
+# User-supplied binaries and ISOs (optional ignore; remove if tracking locally)
+input-isos/*.iso
+output-isos/*.iso

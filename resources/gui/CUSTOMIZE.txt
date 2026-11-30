@@ -1,0 +1,10 @@
+LonghornPatcher Plex GUI Custom Assets
+======================================
+Drop any of these files in resources/gui/ to customize the GUI without editing Python:
+
+  icon.ico / icon.png   - Overrides the window, taskbar, and titlebar icon
+                          (or replace longhorn_orb.png directly)
+  banner_icon.png       - Optional separate 48x48 icon for the top banner
+  sidebar_bg.png        - Custom background image for the left Plex task pane
+  banner_bg.png         - Custom background image for the top header banner
+  plex_theme.qss        - Custom Qt stylesheet overrides appended on load
